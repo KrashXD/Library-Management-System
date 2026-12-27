@@ -1,4 +1,4 @@
-# Basic Library Management System 📚
+# Library Management System Using JAVA📚
 
 A console-based Library Management System built using Java. It allows users to manage books, register members, and handle book issuing and returns.
 
